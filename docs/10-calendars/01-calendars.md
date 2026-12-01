@@ -314,7 +314,7 @@ a mailbox calendar fails. See [Optional Features](#optional-features).
 | Sender of the invitation emails. The default is `DEFAULT_FROM_EMAIL`. | `CALENDAR_INVITATION_FROM_EMAIL` | |
 | Feedback button | `FRONTEND_FEEDBACK_BUTTON_SHOW`, `FRONTEND_FEEDBACK_BUTTON_IDLE` | |
 | Feedback through a Messages widget | `FRONTEND_FEEDBACK_MESSAGES_WIDGET_ENABLED`, `FRONTEND_FEEDBACK_MESSAGES_WIDGET_API_URL`, `FRONTEND_FEEDBACK_MESSAGES_WIDGET_CHANNEL`, `FRONTEND_FEEDBACK_MESSAGES_WIDGET_PATH` | |
-| La Gaufre, the menu of the La Suite apps | `FRONTEND_LAGAUFRE_ENABLED`, `FRONTEND_LAGAUFRE_WIDGET_API_URL`, `FRONTEND_LAGAUFRE_WIDGET_PATH` | |
+| La Gaufre, the menu of the La Suite apps. It shows only when the 3 lines are set: there is no default URL. For the ANCT, the API URL contains the operator ID and, as an option, the SIRET of the organization. | `FRONTEND_LAGAUFRE_ENABLED`, `FRONTEND_LAGAUFRE_WIDGET_API_URL`, `FRONTEND_LAGAUFRE_WIDGET_PATH` | |
 | Video call links to Meet | `FRONTEND_MEET_BASE_URL` | |
 | Frontend theme | `FRONTEND_THEME` | |
 
